@@ -15,4 +15,3 @@ def load_from_stdin():
 
 if __name__ == "__main__":
     load_from_stdin()
-    
